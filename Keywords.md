@@ -27,21 +27,21 @@ IntermediateLogs| String | No default | The path for intermediate Logs folder to
 UsingMolProbity="T"| F or T| T | Using Mol Probity in the Analyser | UsingMolProbity=T
 PhasesUsedCPhasesMatch="HLA,HLB,HLC,HLD"| String  | HLA,HLB,HLC,HLD| Default phases to use in CPhasesMatch| PhasesUsedCPhasesMatch=HLA,HLB,HLC,HLD
 UsingRFree="T"| T or F | T | Using R-free in building | UsingRFree=F  
-BuccaneerIterations="25"| Number | 25 | number of iterations for Buccaneer | BuccaneerIterations=5 	  PhenixPhases="hltofom.Phi_fom.phi,hltofom.Phi_fom.fom,parrot.ABCD.A,parrot.ABCD.B,parrot.ABCD.C,parrot.ABCD.D"|String |hltofom.Phi_fom.phi,hltofom.Phi_fom.fom,parrot.ABCD.A,parrot.ABCD.B,parrot.ABCD.C,parrot.ABCD.D | Columns to use for phenix autobuild (using in the Preparer )  
-DensityModifiedPhenix="F"| T or F | F | To use density modified map in  Phenix AutoBuild  DensityModifiedPhenix=T 
-      PhenixRebuild_in_place="False"| False or True |False|  Phenix autobuild keyword to use Rebuild_in_place | PhenixRebuild_in_place=False  
-      UsingPhenixRebuild_in_place="None"| F or T | None | To make Phenix use Rebuild_in_place | UsingPhenixRebuild_in_place=F
-      Shelxe|String | No default | Shelxe binary file | Shelxe=/shelxe 
-      SlurmAccount=""|String |No default  | Workload manager account. This usually given by IT Dept. | SlurmAccount=AAAAA   
-      SlurmEmail=""|String | No default | Email to use by workload manager to send notification| SlurmEmail=anything@anything.com 
-      CCP4ModuleLoadingCommand="module load chem/ccp4/7.0.066"|String | No default | Load command and the name of ccp4 module |CCP4ModuleLoadingCommand=module load chem/ccp4/7.0.066  
-      PhenixLoadingCommand="module load chem/phenix/1.14-3260"|String | No default load command and name of  phenix module| PhenixLoadingCommand=module load chem/phenix/1.14-3260
-      ShelxeData|String | No default | The path for data folder to use by Shelxe | ShelxeData=ShelxeDatasetsPHIB
-      MR="F"|T or F | F | if this MR cases | MR=T
-      FinalPhasesCPhasesMatch="sfcalc.ABCD.A,sfcalc.ABCD.B,sfcalc.ABCD.C,sfcalc.ABCD.D"|String |sfcalc.ABCD.A,sfcalc.ABCD.B,sfcalc.ABCD.C,sfcalc.ABCD.D | Phases obtained from depoisted model| FinalPhasesCPhasesMatch=sfcalc.ABCD.A,sfcalc.ABCD.B,sfcalc.ABCD.C,sfcalc.ABCD.D
-      
-      PhenixCluster="F"| T or F | F | To use cluster feature in Phenix AutobBuild | PhenixCluster=T 
-      ReplaceToSingleLetter="F"| T or F | F | Replacing pipelines names by its first letter in comparsion tables 
-      UpdateResolutionRefmac="F"| | to use resolution that read from Refmac instead of reading it from the file name (help when the file columns has different resolutions ) | ReplaceToSingleLetter=T 
-      LimitUpdateResolutionFromRefmac="-1"|Number | -1 | limit the resolution that read from Refmac| LimitUpdateResolutionFromRefmac=3.1, meaning the resolutions lower than 3.1 read from Refmac and others take from file name
-      RemoveDummyAtomsFromInitialModel="F"|F or T | F | Removing ARP/wARP dummy atoms before use as initial model for others pipelines | RemoveDummyAtomsFromInitialModel=F
+BuccaneerIterations="25"| Number | 25 | number of iterations for Buccaneer |BuccaneerIterations=5
+PhenixPhases="hltofom.Phi_fom.phi,hltofom.Phi_fom.fom,parrot.ABCD.A,parrot.ABCD.B,parrot.ABCD.C,parrot.ABCD.D"| String | hltofom.Phi_fom.phi,hltofom.Phi_fom.fom,parrot.ABCD.A,parrot.ABCD.B,parrot.ABCD.C,parrot.ABCD.D | Columns to use for phenix autobuild (using in the Preparer ) |PhenixPhases=hltofom.Phi_fom.phi,hltofom.Phi_fom.fom,parrot.ABCD.A,parrot.ABCD.B,parrot.ABCD.C,parrot.ABCD.D    
+DensityModifiedPhenix="F"| T or F | F | To use density modified map in  Phenix AutoBuild|  DensityModifiedPhenix=T 
+PhenixRebuild_in_place="False"| False or True |False|  Phenix autobuild keyword to use Rebuild_in_place | PhenixRebuild_in_place=False  
+UsingPhenixRebuild_in_place="None"| F or T | None | To make Phenix use Rebuild_in_place | UsingPhenixRebuild_in_place=F
+Shelxe|String | No default | Shelxe binary file | Shelxe=/shelxe 
+SlurmAccount=""|String |No default  | Workload manager account. This usually given by IT Dept. | SlurmAccount=AAAAA   
+SlurmEmail=""|String | No default | Email to use by workload manager to send notification| SlurmEmail=anything@anything.com 
+CCP4ModuleLoadingCommand="module load chem/ccp4/7.0.066"|String | No default | Load command and the name of ccp4 module |CCP4ModuleLoadingCommand=module load chem/ccp4/7.0.066  
+PhenixLoadingCommand="module load chem/phenix/1.14-3260"|String | No default load command and name of  phenix module| PhenixLoadingCommand=module load chem/phenix/1.14-3260
+ShelxeData|String | No default | The path for data folder to use by Shelxe | ShelxeData=ShelxeDatasetsPHIB
+MR="F"|T or F | F | if this MR cases | MR=T
+FinalPhasesCPhasesMatch="sfcalc.ABCD.A,sfcalc.ABCD.B,sfcalc.ABCD.C,sfcalc.ABCD.D"|String |sfcalc.ABCD.A,sfcalc.ABCD.B,sfcalc.ABCD.C,sfcalc.ABCD.D | Phases obtained from depoisted model| FinalPhasesCPhasesMatch=sfcalc.ABCD.A,sfcalc.ABCD.B,sfcalc.ABCD.C,sfcalc.ABCD.D
+PhenixCluster="F"| T or F | F | To use cluster feature in Phenix AutobBuild | PhenixCluster=T 
+ReplaceToSingleLetter="F"| T or F | F | Replacing pipelines names by its first letter in comparsion tables 
+UpdateResolutionRefmac="F"| | to use resolution that read from Refmac instead of reading it from the file name (help when the file columns has different resolutions ) | ReplaceToSingleLetter=T 
+LimitUpdateResolutionFromRefmac="-1"|Number | -1 | limit the resolution that read from Refmac| LimitUpdateResolutionFromRefmac=3.1, meaning the resolutions lower than 3.1 read from Refmac and others take from file name
+RemoveDummyAtomsFromInitialModel="F"|F or T | F | Removing ARP/wARP dummy atoms before use as initial model for others pipelines | RemoveDummyAtomsFromInitialModel=F	
