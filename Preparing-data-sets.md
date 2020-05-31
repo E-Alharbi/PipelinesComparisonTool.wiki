@@ -6,7 +6,7 @@ If you want to use your own data sets, then the data sets folders should contain
 -fasta file 
 -deposited model in PDB format
 ```
- Each of these should name in this format PDBID-Resolution-parrot-DM.mtz. For example, 
+ Each of these should be named in this format PDBID-Resolution-parrot-DM. For example, 
 ```
 -1o6a-1.9-parrot-noncs.mtz
 -1o6a-1.9-parrot-noncs.fasta
