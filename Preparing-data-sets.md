@@ -12,3 +12,9 @@ If you want to use your own data sets, then the data sets folders should contain
 -1o6a-1.9-parrot-noncs.fasta
 -1o6a-1.9-parrot-noncs.pdb
 ```
+
+2. To convert the phases to figure of merit to use in ARP/wARP
+```
+java -jar RunComparison.jar chltofom data=DatasetsFolder
+```
+This will create a new folder contains the data sets with figure of merit columns 
