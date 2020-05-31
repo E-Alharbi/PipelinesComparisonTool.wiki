@@ -4,7 +4,8 @@ If you want to use your own data sets, then the data sets folders should contain
 ``` 
 -mtz file
 -fasta file 
--deposited model in PDB format```
+-deposited model in PDB format
+```
  Each of these should name in this format PDBID-Resolution-parrot-DM.mtz. For example, 
 ```
 -1o6a-1.9-parrot-noncs.mtz
